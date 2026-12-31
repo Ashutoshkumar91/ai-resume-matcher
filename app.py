@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import re
 from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metricspairwise import cosine_similarity
+from sklearn.metrics.pairwise import cosine_similarity
 
 st.set_page_config(page_title="AI Resume & JD Matcher", layout="wide")
 
